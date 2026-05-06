@@ -1,0 +1,34 @@
+body{
+    margin: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+}
+
+.avatar{
+    width:200px;
+    height: 200px;
+    
+}
+
+.card{
+    width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 20px;
+    display: flex;
+    justify-content:space-around;
+    background-color: blanchedalmond;
+    color: black;
+    border-bottom: 7px solid #ff5d8f;
+}
+
+.text{
+    line-height: 0.5;
+    font-size: 12px;
+}
+
+
+.heading-p{
+    text-align: center;
+
+}
